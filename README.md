@@ -98,7 +98,7 @@ AI is a transformative and dual-side technology prone to reshape industries, yet
 
 ### Explainability/Interpretability/Mechanical Interpretability
 
-* Lundberg, S. M. et al. (2017). **A unified approach to interpreting model predictions**. Advances in neural information processing systems, 30. [Article](http://papers.nips.cc/paper/7062-a-unified-approach-to-interpreting-model-predictions), [Github](https://github.com/slundberg/shap) ⭐ 25,899 | 🐛 1,034 | 🌐 Jupyter Notebook | 📅 2026-11-24 `University of Washington`
+* Lundberg, S. M. et al. (2017). **A unified approach to interpreting model predictions**. Advances in neural information processing systems, 30. [Article](http://papers.nips.cc/paper/7062-a-unified-approach-to-interpreting-model-predictions), [Github](https://github.com/slundberg/shap) ⭐ 25,900 | 🐛 1,037 | 🌐 Jupyter Notebook | 📅 2026-11-24 `University of Washington`
 * Ribeiro, M. T. et al. (2016, August). **"Why should i trust you?" Explaining the predictions of any classifier**. In Proceedings of the 22nd ACM SIGKDD international conference on knowledge discovery and data mining (pp. 1135-1144). [Article](https://arxiv.org/abs/1602.04938), [Github](https://github.com/marcotcr/lime) ⭐ 12,179 | 🐛 135 | 🌐 JavaScript | 📅 2024-07-25 `University of Washington`
 * Dhurandhar, A. et al. (2018). **Explanations based on the missing: Towards contrastive explanations with pertinent negatives**. Advances in neural information processing systems, 31. [Article](https://papers.nips.cc/paper/7340-explanations-based-on-the-missing-towards-contrastive-explanations-with-pertinent-negatives) `University of Michigan` `IBM Research`
 * Dhurandhar, A. et al. (2018). **Improving simple models with confidence profiles**. Advances in Neural Information Processing Systems, 31. [Article](https://papers.nips.cc/paper/8231-improving-simple-models-with-confidence-profiles) `IBM Research`
@@ -188,8 +188,8 @@ This section features a curated selection of books.
 
 ### Open Access
 
-* Fourrier, C. and et all. (2024) **LLM Evaluation Guidebook**. Github Repository. [Web](https://github.com/huggingface/evaluation-guidebook) ⭐ 2,172 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2025-12-03 `LLM Evaluation`
-* Vizquez, S. & Kubersky, W. (2025) **The Little Book of ML Metrics**. [Book](https://github.com/NannyML/The-Little-Book-of-ML-Metrics) ⭐ 1,014 | 🐛 97 | 🌐 Jupyter Notebook | 📅 2026-10-17 `ML Evaluation`
+* Fourrier, C. and et all. (2024) **LLM Evaluation Guidebook**. Github Repository. [Web](https://github.com/huggingface/evaluation-guidebook) ⭐ 2,173 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2025-12-03 `LLM Evaluation`
+* Vizquez, S. & Kubersky, W. (2025) **The Little Book of ML Metrics**. [Book](https://github.com/NannyML/The-Little-Book-of-ML-Metrics) ⭐ 1,014 | 🐛 97 | 🌐 Jupyter Notebook | 📅 2026-11-28 `ML Evaluation`
 * Barocas, S., Hardt, M., & Narayanan, A. (2023). **Fairness and machine learning: Limitations and opportunities**. MIT press. [Book](https://www.fairmlbook.org)
 * Barrett, M., Gerke, T. & D’Agostino McGowa, L. (2024). **Causal Inference in R** [Book](https://www.r-causal.org) `Causal Inference` `R`
 * Biecek, P., & Burzykowski, T. (2021). **Explanatory model analysis: explore, explain, and examine predictive models**. Chapman and Hall/CRC. [Book](https://ema.drwhy.ai) `Explainability` `Interpretability` `Transparency` `R`
@@ -282,7 +282,7 @@ This section features a curated selection of data sets.
 * [Open Ethics Data Passport](https://openethics.ai/oedp/) `Open Ethics`
 * [EU AI Act Obligation-to-Evidence Dataset](https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-10-27 `CC BY 4.0`
 
-If you are looking for public data sets for your project, this is a [curated collection](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,542 | 🐛 171 | 📅 2026-11-27.
+If you are looking for public data sets for your project, this is a [curated collection](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,552 | 🐛 172 | 📅 2026-11-28.
 
 ## Databases
 
@@ -296,7 +296,7 @@ This section features a curated selection of databases focused on tracking incid
 | [AI Hallucination Cases](https://www.damiencharlotin.com/hallucinations/)                                                           | N/A                                                                                                                                                              | Damien Charlotin     | This database tracks legal decisions1  in cases where generative AI produced hallucinated content – typically fake citations, but also other types of arguments.                                                                                                                                                                                                                                                                                    | Deepfakes, Misinformation |
 | [AI Risk Repository](https://airisk.mit.edu)                                                                                        | [The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy of Risks From Artificial Intelligence](https://arxiv.org/abs/2408.12622)            | MIT                  | A comprehensive living database of over 1600 AI risks categorized by their cause and risk domain.                                                                                                                                                                                                                                                                                                                                                   | AI Risk                   |
 | [Deployer AI Risk Register (DARR)](https://www.airiskdeployer.org)                                                                  | [Zenodo](https://doi.org/10.5281/zenodo.21223592)                                                                                                                | MindXO               | Canonical AI risks for organizations that deploy AI systems, consolidated from the MIT AI Risk Repository and crosswalked to ISO/IEC 42001, the EU AI Act, and MITRE ATLAS. Open data (CC BY 4.0); [source on GitHub](https://github.com/Myr-Aya/darr-deployer-ai-risk-register) ⭐ 5 \| 🐛 6 \| 🌐 Python \| 📅 2026-07-18.                                                                                                                         | AI Risk                   |
-| [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) ⭐ 466 \| 🐛 0 \| 🌐 HTML \| 📅 2026-11-27 | N/A                                                                                                                                                              | Continuum AI         | An open database of real-world AI agent security incidents: 354 records from 2025 onward, each with at least one primary source, and each flagged for whether harm to a victim was confirmed (`real_harm`) and whether AI involvement is confirmed, disputed or unverified (`ai_involvement`), so demonstrations are kept apart from actual damage. Also covers agent-specific policy and regulation. Open data (CC BY 4.0), with JSON/CSV exports. | AI Agents, AI Security    |
+| [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) ⭐ 527 \| 🐛 0 \| 🌐 HTML \| 📅 2026-11-27 | N/A                                                                                                                                                              | Continuum AI         | An open database of real-world AI agent security incidents: 354 records from 2025 onward, each with at least one primary source, and each flagged for whether harm to a victim was confirmed (`real_harm`) and whether AI involvement is confirmed, disputed or unverified (`ai_involvement`), so demonstrations are kept apart from actual damage. Also covers agent-specific policy and regulation. Open data (CC BY 4.0), with JSON/CSV exports. | AI Agents, AI Security    |
 | [Political Deepfakes Incidents Database](https://airtable.com/appOU03dlKuBdbmty/shrEkrIYINbrcKQ3z/tbleGYjNLn2D4Xfzs)                | [Merging AI Incidents Research with Political Misinformation Research: Introducing the Political Deepfakes Incidents Database](https://arxiv.org/abs/2409.15319) | Purdue University    | A collection of politically-salient deepfakes, encompassing synthetically-created videos, images, and less-sophisticated \`cheapfakes.'                                                                                                                                                                                                                                                                                                             | Deepfakes                 |
 
 This section is under review and the rest of entries will be added to the table with extended information.
@@ -826,7 +826,7 @@ Additional translations in Spanish can be found [here](https://tienda.aenor.com/
 
 ### Learning Resources for ISO/IEC Standards
 
-* [ISO 42001 Visual Library](https://github.com/nelsambrose/ISO-42001-Visual-Library) ⭐ 9 | 🐛 0 | 🌐 HTML | 📅 2026-11-06
+* [ISO 42001 Visual Library](https://github.com/nelsambrose/ISO-42001-Visual-Library) ⭐ 10 | 🐛 0 | 🌐 HTML | 📅 2026-11-06
   — A visual learning library for ISO/IEC 42001:2023 covering all clauses,
   Annex A controls and the PDCA cycle through reference cards, memory cards
   and deep dives. Open source, CC BY 4.0.
@@ -861,12 +861,12 @@ This section is under review and the rest of entries will be added to the table 
 
 This subsection includes dedicated platforms, tools, and control planes for governing AI agent behavior, enforcing policies, and maintaining trust at runtime.
 
-* [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 64,067 | 🐛 5,625 | 🌐 Python | 📅 2026-11-28 `liteLLM`
-* [Agent Governance Toolkit (AGT)](https://github.com/microsoft/agent-governance-toolkit) ⭐ 6,619 | 🐛 192 | 🌐 Python | 📅 2026-11-24 `Microsoft`
-* [Context Forge](https://github.com/IBM/mcp-context-forge) ⭐ 4,904 | 🐛 1,016 | 🌐 Python | 📅 2026-11-27 `IBM`
-* [Cordum](https://github.com/cordum-io/cordum) ⭐ 500 | 🐛 14 | 🌐 Go | 📅 2026-11-28 `Cordum IO`
-* [Invariant Guardrails](https://github.com/invariantlabs-ai/invariant) ⭐ 479 | 🐛 16 | 🌐 Python | 📅 2026-01-12 `Invariant Labs`
-* [Verifywise](https://github.com/verifywise-ai/verifywise) ⭐ 380 | 🐛 65 | 🌐 TypeScript | 📅 2026-11-28 `VerifyWise`
+* [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 64,113 | 🐛 5,626 | 🌐 Python | 📅 2026-11-29 `liteLLM`
+* [Agent Governance Toolkit (AGT)](https://github.com/microsoft/agent-governance-toolkit) ⭐ 6,623 | 🐛 194 | 🌐 Python | 📅 2026-11-24 `Microsoft`
+* [Context Forge](https://github.com/IBM/mcp-context-forge) ⭐ 4,908 | 🐛 1,017 | 🌐 Python | 📅 2026-11-27 `IBM`
+* [Cordum](https://github.com/cordum-io/cordum) ⭐ 500 | 🐛 14 | 🌐 Go | 📅 2026-11-29 `Cordum IO`
+* [Invariant Guardrails](https://github.com/invariantlabs-ai/invariant) ⭐ 480 | 🐛 16 | 🌐 Python | 📅 2026-01-12 `Invariant Labs`
+* [Verifywise](https://github.com/verifywise-ai/verifywise) ⭐ 379 | 🐛 70 | 🌐 TypeScript | 📅 2026-11-29 `VerifyWise`
 * [Coral Server](https://github.com/Coral-Protocol/coral-server) ⭐ 254 | 🐛 82 | 🌐 Kotlin | 📅 2026-11-28 `CoralOS`
 * [TrinityGuard](https://github.com/AI45Lab/TrinityGuard) ⭐ 221 | 🐛 2 | 🌐 Python | 📅 2026-06-25 `Shanghai Artificial Intelligence Laboratory` `AI45 Lab`
 * [Gate22](https://github.com/aipotheosis-labs/gate22) ⭐ 181 | 🐛 23 | 🌐 TypeScript | 📅 2025-12-12 `Aipotheosis Labs`
@@ -889,7 +889,7 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 
 ### Audit
 
-* [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,247 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01 `TypeScript` - Records an AI agent's run from outside the process — the verbatim model requests and responses, every tool call with its arguments, shell exit codes and file changes — and replays it offline so the recorded run can be re-executed and inspected rather than reconstructed from logs. Local files, nothing uploaded. Makes no compliance claim and has no tamper-evidence; it produces the underlying record, not an attestation about it.
+* [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,251 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01 `TypeScript` - Records an AI agent's run from outside the process — the verbatim model requests and responses, every tool call with its arguments, shell exit codes and file changes — and replays it offline so the recorded run can be re-executed and inspected rather than reconstructed from logs. Local files, nothing uploaded. Makes no compliance claim and has no tamper-evidence; it produces the underlying record, not an attestation about it.
 * [AIR Blackbox](https://github.com/airblackbox/gateway) ⭐ 25 | 🐛 13 | 🌐 Python | 📅 2026-11-23 `Python` - Open-source EU AI Act compliance scanner and runtime trust layer for Python AI agents. HMAC-SHA256 tamper-evident audit chains, PII detection, and prompt injection blocking. Trust layers for LangChain, CrewAI, AutoGen, OpenAI, Google ADK, and Claude Agent SDK. ([Website](https://airblackbox.ai) | [PyPI](https://pypi.org/project/air-blackbox/))
 * [PRML / falsify](https://github.com/studio-11-co/falsify) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-11-27 `Python, JS, Go, Rust` `falsify` - Pre-Registered ML Manifest specification (CC BY 4.0). Commits an evaluation claim (metric, comparator, threshold, dataset hash, seed, producer identity) to a SHA-256 hash before the experiment runs. Tamper-evident audit trail; subcategory crosswalks for [EU AI Act Article 12](https://spec.falsify.dev/eu-ai-act/article-12/), [NIST AI RMF](https://spec.falsify.dev/nist-ai-rmf/), [ISO/IEC 42001](https://spec.falsify.dev/iso-42001/). Four byte-equivalent reference implementations across 21 conformance vectors. Zenodo DOI [10.5281/zenodo.20177839](https://doi.org/10.5281/zenodo.20177839), in [SchemaStore](https://www.schemastore.org/) catalog.
 * [Systima Comply](https://github.com/systima-ai/comply) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-25 `TypeScript` `Systima`
@@ -898,8 +898,8 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 ### Causal Inference
 
 * [DoWhy](https://github.com/Microsoft/dowhy) ⭐ 8,418 | 🐛 190 | 🌐 Python | 📅 2026-11-17 `Python` `Microsoft`
-* [CausalPy](https://github.com/pymc-labs/CausalPy) ⭐ 1,218 | 🐛 189 | 🌐 Python | 📅 2026-11-26 `Python`
-* [Causal Inference 360](https://github.com/BiomedSciAI/causallib) ⭐ 836 | 🐛 7 | 🌐 Python | 📅 2026-05-26 `Python`
+* [CausalPy](https://github.com/pymc-labs/CausalPy) ⭐ 1,218 | 🐛 188 | 🌐 Python | 📅 2026-11-28 `Python`
+* [Causal Inference 360](https://github.com/BiomedSciAI/causallib) ⭐ 836 | 🐛 6 | 🌐 Python | 📅 2026-05-26 `Python`
 * [CausalAI](https://github.com/salesforce/causalai) ⚠️ Archived `Python` `Salesforce`
 * [AIPW: Augmented Inverse Probability Weighting](https://cran.r-project.org/web/packages/AIPW/index.html)
 * [caugi (Causal Graph Interface)](https://cran.r-project.org/web/packages/caugi/index.html) `R`
@@ -933,11 +933,11 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 
 ### Drift
 
-* [phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,467 | 🐛 1,312 | 🌐 Python | 📅 2026-11-28 `Python`
-* [Evidently](https://github.com/evidentlyai/evidently) ⭐ 8,088 | 🐛 378 | 🌐 Jupyter Notebook | 📅 2026-09-29 `Python`
+* [phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,477 | 🐛 1,316 | 🌐 Python | 📅 2026-11-29 `Python`
+* [Evidently](https://github.com/evidentlyai/evidently) ⭐ 8,088 | 🐛 379 | 🌐 Jupyter Notebook | 📅 2026-09-29 `Python`
 * [Deepchecks](https://github.com/deepchecks/deepchecks) ⭐ 4,067 | 🐛 272 | 🌐 Python | 📅 2025-12-28 `Python`
 * [Alibi Detect](https://github.com/SeldonIO/alibi-detect) ⭐ 2,555 | 🐛 153 | 🌐 Jupyter Notebook | 📅 2025-12-11 `Python`
-* [nannyML](https://github.com/NannyML/nannyml) ⭐ 2,162 | 🐛 7 | 🌐 Python | 📅 2025-07-12 `Python`
+* [nannyML](https://github.com/NannyML/nannyml) ⭐ 2,163 | 🐛 7 | 🌐 Python | 📅 2025-07-12 `Python`
 * [PKBooks](https://github.com/Pushp-Kharat1/pkboost) ⭐ 73 | 🐛 0 | 🌐 Rust | 📅 2026-11-14 `Rust`
 * [drifter](https://cran.r-project.org/web/packages/drifter/) `R`
 
@@ -974,29 +974,29 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 
 ### Feature Stores
 
-* [Feast](https://github.com/feast-dev/feast) ⭐ 7,366 | 🐛 404 | 🌐 Python | 📅 2026-11-28 `Python`
+* [Feast](https://github.com/feast-dev/feast) ⭐ 7,366 | 🐛 406 | 🌐 Python | 📅 2026-11-28 `Python`
 * [Featureform](https://github.com/featureform/featureform) ⭐ 1,989 | 🐛 129 | 🌐 Go | 📅 2025-07-03 `Python`
 * [Feathr](https://github.com/feathr-ai/feathr) ⭐ 1,945 | 🐛 165 | 🌐 Scala | 📅 2024-04-04 `Python`
-* [Hopsworks](https://github.com/logicalclocks/hopsworks) ⭐ 1,310 | 🐛 17 | 🌐 Java | 📅 2025-02-10 `Python`
+* [Hopsworks](https://github.com/logicalclocks/hopsworks) ⭐ 1,309 | 🐛 17 | 🌐 Java | 📅 2025-02-10 `Python`
 * [Butterfree](https://github.com/quintoandar/butterfree) ⭐ 319 | 🐛 6 | 🌐 Python | 📅 2026-10-22 `Python`
 
 ### Interpretability/Explicability
 
-* [Shap](https://github.com/slundberg/shap) ⭐ 25,899 | 🐛 1,034 | 🌐 Jupyter Notebook | 📅 2026-11-24 `Python`
+* [Shap](https://github.com/slundberg/shap) ⭐ 25,900 | 🐛 1,037 | 🌐 Jupyter Notebook | 📅 2026-11-24 `Python`
 * [captum](https://github.com/pytorch/captum) ⭐ 5,727 | 🐛 103 | 🌐 Python | 📅 2026-11-25 `Python` `PyTorch`
 * [Transformer Debugger](https://github.com/openai/transformer-debugger) ⭐ 4,123 | 🐛 17 | 🌐 Python | 📅 2026-04-15 `Python` `OpenAI`
 * [Shapash](https://github.com/maif/shapash) ⭐ 3,302 | 🐛 31 | 🌐 Jupyter Notebook | 📅 2026-11-27 `Python`
 * [dtreeviz](https://github.com/parrt/dtreeviz) ⭐ 3,161 | 🐛 75 | 🌐 Jupyter Notebook | 📅 2026-01-02 `Python`
 * [AI360 Toolkit](https://github.com/Trusted-AI/AIF360) ⭐ 2,886 | 🐛 237 | 🌐 Python | 📅 2026-06-15 `Python` `R` `IBM`
 * [eli5](https://github.com/TeamHG-Memex/eli5) ⭐ 2,862 | 🐛 163 | 🌐 Jupyter Notebook | 📅 2026-04-08 `Python`
-* [Alibi Explain](https://github.com/SeldonIO/alibi) ⭐ 2,647 | 🐛 161 | 🌐 Python | 📅 2025-10-17 `Python`
-* [ExplainerHub](https://explainerdashboard.readthedocs.io/en/latest/index.html) [in github](https://github.com/oegedijk/explainerdashboard) ⭐ 2,515 | 🐛 1 | 🌐 Python | 📅 2026-02-11 `Python`
-* [Diverse Counterfactual Explanations (DiCE)](https://github.com/interpretml/DiCE) ⭐ 1,532 | 🐛 109 | 🌐 Python | 📅 2025-07-13 `Python` `Microsoft`
+* [Alibi Explain](https://github.com/SeldonIO/alibi) ⭐ 2,648 | 🐛 161 | 🌐 Python | 📅 2025-10-17 `Python`
+* [ExplainerHub](https://explainerdashboard.readthedocs.io/en/latest/index.html) [in github](https://github.com/oegedijk/explainerdashboard) ⭐ 2,516 | 🐛 1 | 🌐 Python | 📅 2026-02-11 `Python`
+* [Diverse Counterfactual Explanations (DiCE)](https://github.com/interpretml/DiCE) ⭐ 1,533 | 🐛 109 | 🌐 Python | 📅 2025-07-13 `Python` `Microsoft`
 * [innvestigate](https://github.com/albermax/innvestigate) ⭐ 1,310 | 🐛 61 | 🌐 Python | 📅 2025-04-11 `Python` `Neural Networks`
 * [XAI - An eXplainability toolbox for machine learning](https://github.com/EthicalML/xai) ⭐ 1,270 | 🐛 1 | 🌐 Python | 📅 2025-11-29 `Python` `The Institute for Ethical Machine Learning`
 * [Automated interpretability](https://github.com/openai/automated-interpretability) ⚠️ Archived `Python` `OpenAI`
 * [OmniXAI](https://github.com/salesforce/OmniXAI) ⭐ 976 | 🐛 24 | 🌐 Jupyter Notebook | 📅 2026-06-02 `Python` `Salesforce`
-* [Human Learn](https://github.com/koaning/human-learn) ⭐ 834 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2026-03-09 `Python`
+* [Human Learn](https://github.com/koaning/human-learn) ⭐ 835 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2026-03-09 `Python`
 * [xplique](https://github.com/deel-ai/xplique) ⭐ 760 | 🐛 13 | 🌐 Python | 📅 2026-11-25 `Python`
 * [fasttreeshap](https://github.com/linkedin/fasttreeshap) ⭐ 567 | 🐛 17 | 🌐 Python | 📅 2023-06-26 `Python` `LinkedIn`
 * [ReasonGraph](https://github.com/ZongqianLi/ReasonGraph) ⭐ 517 | 🐛 4 | 🌐 HTML | 📅 2026-03-09 `Python`
@@ -1047,7 +1047,7 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 
 ### Interpretable Models
 
-* [interpretML](https://github.com/interpretml/interpret) ⭐ 6,991 | 🐛 49 | 🌐 C++ | 📅 2026-11-23 `Python` `Microsoft` [`R`](https://cran.r-project.org/web/packages/interpret/index.html)
+* [interpretML](https://github.com/interpretml/interpret) ⭐ 6,991 | 🐛 50 | 🌐 C++ | 📅 2026-11-23 `Python` `Microsoft` [`R`](https://cran.r-project.org/web/packages/interpret/index.html)
 * [imodels](https://github.com/csinva/imodels) ⭐ 1,630 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-11-25 `Python`
 * [PiML Toolbox](https://github.com/SelfExplainML/PiML-Toolbox) ⭐ 1,287 | 🐛 19 | 🌐 Jupyter Notebook | 📅 2025-03-30 `Python`
 * [Tensorflow Lattice](https://github.com/tensorflow/lattice) ⚠️ Archived `Python` `Google`
@@ -1065,29 +1065,29 @@ Measuring progress is fundamental to the advancement of any scientific field. As
 New approaches are emerging to established protocol or methodology for conducting AI evaluations such as [PREP-Eval v1.0
 Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.github.io/prep-eval/) or [Evals-Consensus](https://evals-consensus.ai).
 
-* [Langfuse](https://github.com/langfuse/langfuse) ⭐ 37,950 | 🐛 1,250 | 🌐 TypeScript | 📅 2026-11-28 [Scores](https://langfuse.com/docs/scores/overview) `Python`
-* [Promptfoo](https://github.com/promptfoo/promptfoo) ⭐ 27,776 | 🐛 1,086 | 🌐 TypeScript | 📅 2026-11-28 `Python`
-* [opik](https://github.com/comet-ml/opik) ⭐ 23,522 | 🐛 229 | 🌐 Java | 📅 2026-11-28 `Comet` `Python`
-* [evals](https://github.com/openai/evals) ⭐ 19,818 | 🐛 356 | 🌐 Python | 📅 2026-04-14 `Python` `OpenAI`
-* [DeepEval](https://github.com/confident-ai/deepeval) ⭐ 19,719 | 🐛 948 | 🌐 Python | 📅 2026-11-27 `Python`
-* [ragas](https://github.com/explodinggradients/ragas) ⭐ 16,447 | 🐛 607 | 🌐 Python | 📅 2026-11-14 `Python`
-* [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) ⭐ 14,550 | 🐛 1,420 | 🌐 Python | 📅 2026-11-04 `Python`
-* [Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,467 | 🐛 1,312 | 🌐 Python | 📅 2026-11-28 `Arize AI` `Python`
-* [Giskard](https://github.com/Giskard-AI/giskard) ⭐ 5,974 | 🐛 110 | 🌐 Python | 📅 2026-11-26 `Python`
-* [Azure AI Evaluation](https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/evaluation/azure-ai-evaluation) ⭐ 5,626 | 🐛 1,176 | 🌐 Python | 📅 2026-11-28 `Python` `Microsoft`
-* [simple evals](https://github.com/openai/simple-evals) ⭐ 4,716 | 🐛 79 | 🌐 Python | 📅 2026-04-22 `Python` `OpenAI`
-* [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) ⭐ 4,513 | 🐛 23 | 🌐 Python | 📅 2026-11-28 `Python`
+* [Langfuse](https://github.com/langfuse/langfuse) ⭐ 37,972 | 🐛 1,256 | 🌐 TypeScript | 📅 2026-11-29 [Scores](https://langfuse.com/docs/scores/overview) `Python`
+* [Promptfoo](https://github.com/promptfoo/promptfoo) ⭐ 27,806 | 🐛 1,109 | 🌐 TypeScript | 📅 2026-11-29 `Python`
+* [opik](https://github.com/comet-ml/opik) ⭐ 23,526 | 🐛 234 | 🌐 Java | 📅 2026-11-29 `Comet` `Python`
+* [evals](https://github.com/openai/evals) ⭐ 19,821 | 🐛 357 | 🌐 Python | 📅 2026-04-14 `Python` `OpenAI`
+* [DeepEval](https://github.com/confident-ai/deepeval) ⭐ 19,731 | 🐛 950 | 🌐 Python | 📅 2026-11-27 `Python`
+* [ragas](https://github.com/explodinggradients/ragas) ⭐ 16,469 | 🐛 611 | 🌐 Python | 📅 2026-11-14 `Python`
+* [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) ⭐ 14,557 | 🐛 1,425 | 🌐 Python | 📅 2026-11-04 `Python`
+* [Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,477 | 🐛 1,316 | 🌐 Python | 📅 2026-11-29 `Arize AI` `Python`
+* [Giskard](https://github.com/Giskard-AI/giskard) ⭐ 5,975 | 🐛 114 | 🌐 Python | 📅 2026-11-29 `Python`
+* [Azure AI Evaluation](https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/evaluation/azure-ai-evaluation) ⭐ 5,626 | 🐛 1,177 | 🌐 Python | 📅 2026-11-29 `Python` `Microsoft`
+* [simple evals](https://github.com/openai/simple-evals) ⭐ 4,715 | 🐛 79 | 🌐 Python | 📅 2026-04-22 `Python` `OpenAI`
+* [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) ⭐ 4,514 | 🐛 25 | 🌐 Python | 📅 2026-11-28 `Python`
 * [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) ⭐ 4,509 | 🐛 347 | 🌐 Python | 📅 2026-11-27 `Python`
-* [PurpleLlama](https://github.com/meta-llama/PurpleLlama) ⭐ 4,498 | 🐛 99 | 🌐 Python | 📅 2026-11-20 `Python` `Meta`
-* [CLUE benchmark](https://github.com/CLUEbenchmark/CLUE) ⭐ 4,287 | 🐛 82 | 🌐 Python | 📅 2026-02-06 `Python`
-* [EvalScope](https://github.com/modelscope/evalscope) ⭐ 3,747 | 🐛 32 | 🌐 Python | 📅 2026-11-28 `Python`
-* [HELM](https://github.com/stanford-crfm/helm) ⭐ 2,980 | 🐛 132 | 🌐 Python | 📅 2026-09-01 `Python`
-* [LightEval](https://github.com/huggingface/lighteval) ⭐ 2,594 | 🐛 538 | 🌐 Python | 📅 2026-11-18 `HuggingFace` `Python`
-* [τ²-bench: Evaluating Conversational Agents in a Dual-Control Environment](https://github.com/sierra-research/tau2-bench) ⭐ 2,531 | 🐛 373 | 🌐 Python | 📅 2026-11-21 `Python`
-* [Future AGI](https://github.com/future-agi/future-agi) ⭐ 2,302 | 🐛 951 | 🌐 Python | 📅 2026-11-28 `Python` `TypeScript`
+* [PurpleLlama](https://github.com/meta-llama/PurpleLlama) ⭐ 4,499 | 🐛 99 | 🌐 Python | 📅 2026-11-20 `Python` `Meta`
+* [CLUE benchmark](https://github.com/CLUEbenchmark/CLUE) ⭐ 4,286 | 🐛 82 | 🌐 Python | 📅 2026-02-06 `Python`
+* [EvalScope](https://github.com/modelscope/evalscope) ⭐ 3,748 | 🐛 34 | 🌐 Python | 📅 2026-11-28 `Python`
+* [HELM](https://github.com/stanford-crfm/helm) ⭐ 2,979 | 🐛 133 | 🌐 Python | 📅 2026-09-01 `Python`
+* [LightEval](https://github.com/huggingface/lighteval) ⭐ 2,594 | 🐛 542 | 🌐 Python | 📅 2026-11-18 `HuggingFace` `Python`
+* [τ²-bench: Evaluating Conversational Agents in a Dual-Control Environment](https://github.com/sierra-research/tau2-bench) ⭐ 2,535 | 🐛 381 | 🌐 Python | 📅 2026-11-21 `Python`
+* [Future AGI](https://github.com/future-agi/future-agi) ⭐ 2,306 | 🐛 1,053 | 🌐 Python | 📅 2026-11-29 `Python` `TypeScript`
 * [AlpacaEval](https://github.com/tatsu-lab/alpaca_eval) ⭐ 2,027 | 🐛 35 | 🌐 Jupyter Notebook | 📅 2025-08-09 `Python`
 * [DeepSWE](https://github.com/datacurve-ai/deep-swe) ⭐ 1,931 | 🐛 120 | 🌐 Python | 📅 2026-08-26 `Python`
-* [Petri](https://github.com/safety-research/petri) ⭐ 1,433 | 🐛 62 | 🌐 Python | 📅 2026-11-26 `Python`
+* [Petri](https://github.com/safety-research/petri) ⭐ 1,435 | 🐛 63 | 🌐 Python | 📅 2026-11-26 `Python`
 * [Yet Another Applied LLM Benchmark](https://github.com/carlini/yet-another-applied-llm-benchmark) ⭐ 1,071 | 🐛 11 | 🌐 Python | 📅 2025-04-27 `Python`
 * [WindowsAgentArena](https://github.com/microsoft/windowsagentarena) ⭐ 920 | 🐛 43 | 🌐 Python | 📅 2026-10-26 `Python` `Microsoft`
 * [RewardBench: Evaluating Reward Models](https://github.com/allenai/reward-bench) ⭐ 750 | 🐛 14 | 🌐 Python | 📅 2026-10-14 `Python` `Ai2`
@@ -1095,23 +1095,23 @@ Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.gi
 * [MLGym](https://github.com/facebookresearch/MLGym) ⚠️ Archived `Python` `Facebook` `Agents`
 * [SnitchBench](https://github.com/t3dotgg/SnitchBench) ⭐ 607 | 🐛 11 | 🌐 TypeScript | 📅 2026-02-20 `Python`
 * [KLUE: Korean Language Understanding Evaluation](https://github.com/KLUE-benchmark/KLUE) ⭐ 606 | 🐛 19 | 📅 2026-06-30 `Python`
-* [MMMU](https://github.com/MMMU-Benchmark/MMMU) ⭐ 602 | 🐛 4 | 🌐 Python | 📅 2026-11-13 `Apple` `Python`
+* [MMMU](https://github.com/MMMU-Benchmark/MMMU) ⭐ 603 | 🐛 4 | 🌐 Python | 📅 2026-11-13 `Apple` `Python`
 * [GPQA: A Graduate-Level Google-Proof Q\&A Benchmark](https://github.com/idavidrein/gpqa) ⭐ 552 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2024-09-30 `Python` `dataset` [Epoch Dashboard](https://epoch.ai/benchmarks/gpqa-diamond?view=graph\&tab=release-date)
 * [Moonshoot](https://github.com/aiverify-foundation/moonshot) ⭐ 366 | 🐛 4 | 🌐 Python | 📅 2026-06-10 `AI Verify Foundation` `Python`
 * [Verdict](https://github.com/haizelabs/verdict) ⭐ 353 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2025-11-05 `Python`
 * [JGLUE: Japanese General Language Understanding Evaluation](https://github.com/yahoojapan/JGLUE) ⭐ 349 | 🐛 4 | 🌐 Python | 📅 2025-03-31 `Python`
 * [FlagEval](https://github.com/flageval-baai/FlagEval) ⭐ 338 | 🐛 10 | 🌐 Python | 📅 2025-04-24 `Python` `BAAI`
-* [Banana-lyzer](https://github.com/reworkd/bananalyzer) ⭐ 332 | 🐛 11 | 🌐 Python | 📅 2025-01-01 `Python`
+* [Banana-lyzer](https://github.com/reworkd/bananalyzer) ⭐ 333 | 🐛 11 | 🌐 Python | 📅 2025-01-01 `Python`
 * [Prometheus](https://github.com/prometheus-eval/prometheus) ⭐ 327 | 🐛 4 | 🌐 Python | 📅 2023-11-11 `Python`
 * [HAL Harness](https://github.com/princeton-pli/hal-harness) ⚠️ Archived `Python` `PLI`
 * [BALROG](https://github.com/balrog-ai/BALROG) ⭐ 278 | 🐛 3 | 🌐 Python | 📅 2026-04-09 `Python`
 * [FMBench](https://github.com/aws-samples/foundation-model-benchmarking-tool) ⭐ 256 | 🐛 52 | 🌐 Jupyter Notebook | 📅 2025-04-11 `Python` `Amazon`
 * [MCPBench: A Benchmark for Evaluating MCP Servers](https://github.com/modelscope/MCPBench) ⭐ 252 | 🐛 6 | 🌐 Python | 📅 2025-09-03 `Python` `ModelScope`
 * [SALAD-BENCH](https://github.com/OpenSafetyLab/SALAD-BENCH) ⭐ 176 | 🐛 0 | 🌐 Python | 📅 2025-03-08 [Article](https://arxiv.org/abs/2402.05044) `Python`
-* [StrongREJECT jailbreak benchmark](https://github.com/dsbowen/strong_reject) ⭐ 163 | 🐛 13 | 🌐 Python | 📅 2025-07-07 `Python`
+* [StrongREJECT jailbreak benchmark](https://github.com/dsbowen/strong_reject) ⭐ 164 | 🐛 13 | 🌐 Python | 📅 2025-07-07 `Python`
 * [Political Even-handedness Evaluation](https://github.com/anthropics/political-neutrality-eval) ⭐ 154 | 🐛 5 | 🌐 Python | 📅 2025-11-13 `Python` `Anthropic AI`
 * [BIG-Bench Extra Hard](https://github.com/google-deepmind/bbeh) ⚠️ Archived `Python` `Deepmind`
-* [DELEGATE-52](https://github.com/microsoft/DELEGATE52) ⭐ 124 | 🐛 3 | 🌐 Python | 📅 2026-06-12 `Python` `Microsoft` Paper [LLMs Corrupt Your Documents When You Delegate](https://arxiv.org/abs/2604.15597)
+* [DELEGATE-52](https://github.com/microsoft/DELEGATE52) ⭐ 125 | 🐛 3 | 🌐 Python | 📅 2026-06-12 `Python` `Microsoft` Paper [LLMs Corrupt Your Documents When You Delegate](https://arxiv.org/abs/2604.15597)
 * [MalayMMLU](https://github.com/UMxYTL-AI-Labs/MalayMMLU) ⭐ 75 | 🐛 2 | 🌐 Python | 📅 2026-02-13 `Python` `YTL AI Labs`
 * [TealTiger](https://github.com/agentguard-ai/tealtiger) ⭐ 35 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-27 `Python` `TypeScript`
 * [FBI: Finding Blindspots in LLM Evaluations with Interpretable Checklists](https://github.com/AI4Bharat/FBI) ⭐ 31 | 🐛 1 | 🌐 Python | 📅 2025-08-14 `Python`
@@ -1193,14 +1193,14 @@ Additional benchmarks can be found [here](https://airtable.com/app83SBBFk9WO25hJ
 
 ### LLM Regulation Compliance
 
-* [Tunix](https://github.com/google/tunix) ⭐ 2,524 | 🐛 587 | 🌐 Python | 📅 2026-11-27 `Python` `Google`
+* [Tunix](https://github.com/google/tunix) ⭐ 2,527 | 🐛 588 | 🌐 Python | 📅 2026-11-27 `Python` `Google`
 * [COMPL-AI](https://compl-ai.org) `Python` `ETH Zurich` `Insait` `LaticeFlow AI`
 
 ### Performance (& Automated ML)
 
 * [NNI: Neural Network Intelligence](https://github.com/microsoft/nni) ⚠️ Archived `Python` `Microsoft`
 * [AutoKeras](https://github.com/keras-team/autokeras) ⭐ 9,340 | 🐛 161 | 🌐 Python | 📅 2025-11-25 `Python`
-* [Auto-Sklearn](https://github.com/automl/auto-sklearn) ⭐ 8,148 | 🐛 205 | 🌐 Python | 📅 2026-11-22 `Python`
+* [Auto-Sklearn](https://github.com/automl/auto-sklearn) ⭐ 8,147 | 🐛 205 | 🌐 Python | 📅 2026-11-22 `Python`
 * [WeightWatcher](https://github.com/CalculatedContent/WeightWatcher) ⭐ 1,787 | 🐛 121 | 🌐 Python | 📅 2026-10-26 ([Examples](https://github.com/CalculatedContent/WeightWatcher-Examples) ⭐ 11 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-12-24) `Python`
 * [TensorFlow Model Analysis](https://github.com/tensorflow/model-analysis) ⭐ 1,271 | 🐛 15 | 🌐 Python | 📅 2026-08-14 `Python` `Google`
 * [performance](https://github.com/easystats/performance) ⭐ 1,161 | 🐛 74 | 🌐 R | 📅 2026-11-28 `R`
@@ -1209,7 +1209,7 @@ Additional benchmarks can be found [here](https://airtable.com/app83SBBFk9WO25hJ
 * [yardstick](https://github.com/tidymodels/yardstick) ⭐ 407 | 🐛 27 | 🌐 R | 📅 2026-11-18 `R`
 * [MLmetrics](https://github.com/yanyachen/MLmetrics) ⭐ 70 | 🐛 10 | 🌐 R | 📅 2024-04-13 `R`
 * [auditor](https://github.com/ModelOriented/auditor) ⭐ 60 | 🐛 8 | 🌐 R | 📅 2024-01-09 `R`
-* [model-diagnostics](https://github.com/lorentzenchr/model-diagnostics) ⭐ 46 | 🐛 12 | 🌐 Python | 📅 2026-11-07 `Python`
+* [model-diagnostics](https://github.com/lorentzenchr/model-diagnostics) ⭐ 46 | 🐛 12 | 🌐 Python | 📅 2026-11-28 `Python`
 * [EloML](https://github.com/ModelOriented/EloML) ⭐ 28 | 🐛 3 | 🌐 R | 📅 2022-06-17 `R`
 * [SLmetrics](https://github.com/serkor1/SLmetrics/) ⭐ 27 | 🐛 1 | 🌐 C++ | 📅 2025-06-21 `R`
 * [automl: Deep Learning with Metaheuristic](https://cran.r-project.org/web/packages/automl/index.html) `R`
@@ -1239,15 +1239,15 @@ Additional benchmarks can be found [here](https://airtable.com/app83SBBFk9WO25hJ
 
 Language-level tools for expressing, validating, and enforcing authorization policies applicable to agent capability bounds, tool access, and data permissions.
 
-* [Casbin](https://github.com/casbin/casbin) ⭐ 20,514 | 🐛 39 | 🌐 Go | 📅 2026-11-25 `Apache`
-* [Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa) ⭐ 12,539 | 🐛 286 | 🌐 Go | 📅 2026-11-28
-* [SpiceDB](https://github.com/authzed/spicedb) ⭐ 7,245 | 🐛 205 | 🌐 Go | 📅 2026-11-27 - Google Zanzibar-inspired database for fine-grained, relationship-based authorization. Useful for cross-agent and multi-tenant permission modeling.
-* [Cedar](https://github.com/cedar-policy/cedar) ⭐ 1,906 | 🐛 184 | 🌐 Rust | 📅 2026-11-27 `Amazon`
+* [Casbin](https://github.com/casbin/casbin) ⭐ 20,517 | 🐛 39 | 🌐 Go | 📅 2026-11-25 `Apache`
+* [Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa) ⭐ 12,542 | 🐛 288 | 🌐 Go | 📅 2026-11-28
+* [SpiceDB](https://github.com/authzed/spicedb) ⭐ 7,247 | 🐛 205 | 🌐 Go | 📅 2026-11-27 - Google Zanzibar-inspired database for fine-grained, relationship-based authorization. Useful for cross-agent and multi-tenant permission modeling.
+* [Cedar](https://github.com/cedar-policy/cedar) ⭐ 1,910 | 🐛 184 | 🌐 Rust | 📅 2026-11-27 `Amazon`
 * [GOPAL](https://github.com/Principled-Evolution/gopal) ⭐ 9 | 🐛 16 | 🌐 Open Policy Agent | 📅 2026-09-19 `Rego` `OPA` `Principled Evolution`
 
 ### Privacy
 
-* [SEAL](https://github.com/Microsoft/SEAL) ⭐ 4,067 | 🐛 110 | 🌐 C++ | 📅 2026-11-28 `Python` `Microsoft`
+* [SEAL](https://github.com/Microsoft/SEAL) ⭐ 4,066 | 🐛 110 | 🌐 C++ | 📅 2026-11-28 `Python` `Microsoft`
 * [Tensorflow Privacy](https://github.com/tensorflow/privacy) ⭐ 2,042 | 🐛 138 | 🌐 Python | 📅 2026-11-18 `Python` `Google`
 * [Diffprivlib](https://github.com/IBM/differential-privacy-library) ⭐ 921 | 🐛 19 | 🌐 Python | 📅 2026-11-26 `Python` `IBM`
 * [Privacy Meter](https://github.com/privacytrustlab/ml_privacy_meter) ⭐ 729 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2025-04-26 `Python` `National University of Singapore`
@@ -1275,12 +1275,12 @@ Language-level tools for expressing, validating, and enforcing authorization pol
 
 ### Safety
 
-* [Garak](https://github.com/NVIDIA/garak) ⭐ 10,214 | 🐛 619 | 🌐 Python | 📅 2026-11-25 `Python` `Nvidia`
-* [Bandit](https://github.com/PyCQA/bandit) ⭐ 8,407 | 🐛 269 | 🌐 Python | 📅 2026-11-09 `Python`
-* [Guardrails](https://github.com/guardrails-ai/guardrails) ⭐ 7,647 | 🐛 62 | 🌐 Python | 📅 2026-11-24 `Python` [Guardrails Hub](https://hub.guardrailsai.com)
-* [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) ⭐ 7,597 | 🐛 302 | 🌐 Python | 📅 2026-11-27 `Python` `Amazon`
+* [Garak](https://github.com/NVIDIA/garak) ⭐ 10,233 | 🐛 644 | 🌐 Python | 📅 2026-11-25 `Python` `Nvidia`
+* [Bandit](https://github.com/PyCQA/bandit) ⭐ 8,409 | 🐛 269 | 🌐 Python | 📅 2026-11-09 `Python`
+* [Guardrails](https://github.com/guardrails-ai/guardrails) ⭐ 7,651 | 🐛 62 | 🌐 Python | 📅 2026-11-24 `Python` [Guardrails Hub](https://hub.guardrailsai.com)
+* [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) ⭐ 7,605 | 🐛 303 | 🌐 Python | 📅 2026-11-27 `Python` `Amazon`
 * [Adversarial Robustness Toolbox (ART)](https://github.com/Trusted-AI/adversarial-robustness-toolbox) ⭐ 6,331 | 🐛 25 | 🌐 Python | 📅 2026-11-27 `Python`
-* [Snyk Agent Scan](https://github.com/snyk/agent-scan) ⭐ 3,286 | 🐛 27 | 🌐 Python | 📅 2026-11-27 `Python`
+* [Snyk Agent Scan](https://github.com/snyk/agent-scan) ⭐ 3,289 | 🐛 27 | 🌐 Python | 📅 2026-11-27 `Python`
 * [Foolbox](https://github.com/bethgelab/foolbox) ⭐ 2,984 | 🐛 29 | 🌐 Python | 📅 2025-12-03 `Python`
 * [Safety CLI](https://github.com/pyupio/safety) ⭐ 1,998 | 🐛 104 | 🌐 Python | 📅 2026-11-05 `Python`
 * [Factool](https://github.com/GAIR-NLP/factool) ⭐ 938 | 🐛 24 | 🌐 Python | 📅 2024-08-19 `Python`
@@ -1289,7 +1289,7 @@ Language-level tools for expressing, validating, and enforcing authorization pol
 * [Vigil](https://github.com/deadbits/vigil-llm) ⭐ 512 | 🐛 16 | 🌐 Python | 📅 2024-01-31
 * [Diotra](https://github.com/usnistgov/dioptra) ⭐ 304 | 🐛 146 | 🌐 Python | 📅 2026-11-27 `Python` `NIST`
 * [Model Inversion Attack ToolBox](https://github.com/ffhibnese/Model-Inversion-Attack-ToolBox) ⭐ 198 | 🐛 3 | 🌐 Python | 📅 2026-09-15 `Python`
-* [wildguard](https://github.com/allenai/wildguard) ⭐ 142 | 🐛 3 | 🌐 Python | 📅 2024-12-02 `Python` `AllenAI`
+* [wildguard](https://github.com/allenai/wildguard) ⭐ 143 | 🐛 3 | 🌐 Python | 📅 2024-12-02 `Python` `AllenAI`
 * [Autoguardrails](https://github.com/SantanderAI/autoguardrails) ⭐ 128 | 🐛 1 | 🌐 Python | 📅 2026-10-01 `Python` `Santander`
 * [RAXE](https://github.com/raxe-ai/raxe-ce) ⭐ 121 | 🐛 5 | 🌐 Python | 📅 2026-10-26 `Python`
 * [AIxploit](https://github.com/AINTRUST-AI/aixploit) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2025-06-24 `Python`
@@ -1298,7 +1298,7 @@ Language-level tools for expressing, validating, and enforcing authorization pol
 
 * [detect-secrets](https://github.com/Yelp/detect-secrets) ⭐ 4,683 | 🐛 198 | 🌐 Python | 📅 2026-04-02 `Python`
 * [Counterfit](https://github.com/Azure/counterfit/) ⚠️ Archived `Python` `Microsoft`
-* [Modelscan](https://github.com/protectai/modelscan) ⭐ 801 | 🐛 108 | 🌐 Python | 📅 2026-09-28 `Python`
+* [Modelscan](https://github.com/protectai/modelscan) ⭐ 802 | 🐛 108 | 🌐 Python | 📅 2026-09-28 `Python`
 * [PyRIT](https://github.com/Azure/PyRIT) ⚠️ Archived `Python` `Microsoft`
 * [Turing Data Safe Haven](https://github.com/alan-turing-institute/data-safe-haven) ⭐ 73 | 🐛 157 | 🌐 Python | 📅 2026-11-25 `Python` `The Alan Turing Institute`
 * [Resk-LLM](https://github.com/Resk-Security/Resk-LLM) ⭐ 21 | 🐛 1 | 🌐 Python | 📅 2026-10-25 `Python`
@@ -1312,9 +1312,9 @@ For consumers:
 
 ### Synthetic Data
 
-* [Snorkel](https://github.com/snorkel-team/snorkel) ⭐ 6,029 | 🐛 22 | 🌐 Python | 📅 2026-10-13 `Python`
+* [Snorkel](https://github.com/snorkel-team/snorkel) ⭐ 6,030 | 🐛 21 | 🌐 Python | 📅 2026-10-13 `Python`
 * [SDV](https://github.com/sdv-dev/SDV) ⭐ 3,612 | 🐛 151 | 🌐 Python | 📅 2026-11-25 `Python`
-* [Curator](https://github.com/bespokelabsai/curator) ⭐ 1,764 | 🐛 84 | 🌐 Python | 📅 2026-11-02
+* [Curator](https://github.com/bespokelabsai/curator) ⭐ 1,763 | 🐛 84 | 🌐 Python | 📅 2026-11-02
 * [YData Synthetic](https://github.com/ydataai/ydata-synthetic) ⭐ 1,660 | 🐛 63 | 🌐 Jupyter Notebook | 📅 2026-09-03 `Python`
 * [Gretel Synthetics](https://github.com/gretelai/gretel-synthetics) ⚠️ Archived `Python`
 * [SmartNoise](https://github.com/opendp/smartnoise-core) ⚠️ Archived `Python` `OpenDP`
@@ -1322,9 +1322,9 @@ For consumers:
 
 ### Sustainability
 
-* [CodeCarbon](https://github.com/mlco2/codecarbon) ⭐ 1,955 | 🐛 137 | 🌐 Python | 📅 2026-11-22 [Website](https://codecarbon.io) `Python`
+* [CodeCarbon](https://github.com/mlco2/codecarbon) ⭐ 1,956 | 🐛 138 | 🌐 Python | 📅 2026-11-22 [Website](https://codecarbon.io) `Python`
 * [Carbon Tracker](https://github.com/lfwa/carbontracker) ⭐ 489 | 🐛 13 | 🌐 Python | 📅 2026-11-05 [Website](https://carbontracker.info) `Python`
-* [Eco2AI](https://github.com/sb-ai-lab/Eco2AI) ⭐ 283 | 🐛 2 | 🌐 Python | 📅 2026-11-03 `Python`
+* [Eco2AI](https://github.com/sb-ai-lab/Eco2AI) ⭐ 282 | 🐛 2 | 🌐 Python | 📅 2026-11-03 `Python`
 * [AI Energy Consumption Calculator](https://aienergycalculator.com)
 * [AI Energy Score](https://huggingface.co/AIEnergyScore)
 * [Azure Sustainability Calculator](https://appsource.microsoft.com/en-us/product/power-bi/coi-sustainability.sustainability_dashboard) `Microsoft`
@@ -1337,8 +1337,8 @@ For consumers:
 ### (RAI) Toolkit
 
 * [Deepchecks](https://github.com/deepchecks/deepchecks) ⭐ 4,067 | 🐛 272 | 🌐 Python | 📅 2025-12-28 `Python`
-* [Responsible AI Toolbox](https://github.com/microsoft/responsible-ai-toolbox) ⭐ 1,862 | 🐛 100 | 🌐 TypeScript | 📅 2026-11-26 `Python` `Microsoft`
-* [Responsible AI Widgets](https://github.com/microsoft/responsible-ai-widgets) ⭐ 1,862 | 🐛 100 | 🌐 TypeScript | 📅 2026-11-26 `R` `Microsoft`
+* [Responsible AI Toolbox](https://github.com/microsoft/responsible-ai-toolbox) ⭐ 1,862 | 🐛 104 | 🌐 TypeScript | 📅 2026-11-26 `Python` `Microsoft`
+* [Responsible AI Widgets](https://github.com/microsoft/responsible-ai-widgets) ⭐ 1,862 | 🐛 104 | 🌐 TypeScript | 📅 2026-11-26 `R` `Microsoft`
 * [Dr. Why](https://github.com/ModelOriented/DrWhy) ⭐ 688 | 🐛 1 | 🌐 R | 📅 2023-02-21 `R` `Warsaw University of Technology`
 * [Zeno Hub](https://github.com/zeno-ml/zeno-hub) ⭐ 51 | 🐛 16 | 🌐 CSS | 📅 2025-05-26 `Python`
 * [Mercury](https://www.bbvaaifactory.com/mercury/) `Python` `BBVA`
@@ -1346,10 +1346,10 @@ For consumers:
 
 ### (AI) Watermarking
 
-* [Watermarks Remover](https://github.com/guillaumemeyer/watermarks-remover) ⭐ 29,038 | 🐛 67 | 🌐 Python | 📅 2026-11-23
+* [Watermarks Remover](https://github.com/guillaumemeyer/watermarks-remover) ⭐ 29,145 | 🐛 69 | 🌐 Python | 📅 2026-11-23
 * [SynthID Text](https://github.com/google-deepmind/synthid-text) ⭐ 1,261 | 🐛 23 | 🌐 Python | 📅 2026-11-18 `Python` `Google`
 * [MarkLLM: An Open-Source Toolkit for LLM Watermarking](https://github.com/thu-bpm/markllm) ⭐ 1,095 | 🐛 0 | 🌐 Python | 📅 2026-11-23 `Python`
-* [AudioSeal: Proactive Localized Watermarking](https://github.com/facebookresearch/audioseal) ⭐ 808 | 🐛 27 | 🌐 Python | 📅 2026-11-03 `Python` `Facebook`
+* [AudioSeal: Proactive Localized Watermarking](https://github.com/facebookresearch/audioseal) ⭐ 809 | 🐛 27 | 🌐 Python | 📅 2026-11-03 `Python` `Facebook`
 * [C2PA](https://c2pa.org)
 * [declaude](https://declaude.org)
 
@@ -1388,4 +1388,4 @@ Curto, J., et al. "Awesome Responsible Artificial Intelligence". *GitHub*, 2026,
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
